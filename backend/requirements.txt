@@ -1,0 +1,2 @@
+# Add the Django, Django REST Framework, PostgreSQL and API-documentation
+# dependencies selected by the team when bootstrapping the backend.

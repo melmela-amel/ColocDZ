@@ -1,0 +1,27 @@
+name: Proposer une fonctionnalité
+description: Décrire un besoin utilisateur ou une amélioration.
+title: "[FEATURE] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Besoin ou problème
+      description: Quel besoin cette proposition doit-elle satisfaire ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Résultat attendu
+      description: Décrire le résultat souhaité sans imposer une solution prématurée.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critères d'acceptation
+      description: Comment l'équipe vérifiera-t-elle que le besoin est satisfait ?
+    validations:
+      required: false
