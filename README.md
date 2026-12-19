@@ -1,5 +1,4 @@
 # ColocDZ
-
 ColocDZ est un projet universitaire de Génie Logiciel : une application de gestion et de partage des dépenses entre colocataires ou membres d'un groupe.
 
 ## Objectifs
