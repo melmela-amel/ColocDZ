@@ -1,0 +1,4 @@
+import { Users, Plus } from 'lucide-react'
+import { demoGroups } from '../data/demoData'
+import PageTitle from '../components/PageTitle'
+export default function Groups(){return <><PageTitle title="Mes groupes" description="Les espaces où vous partagez des dépenses." action={<button className="button" onClick={()=>alert('La création de groupe sera développée ensuite.')}><Plus size={16}/> Créer un groupe</button>}/><div className="cards">{demoGroups.map(g=><article className="group" key={g.id}><span className="group-icon"><Users/></span><h2>{g.name}</h2><p>{g.description}</p><small>{g.members} membres · Groupe de démonstration</small></article>)}</div></>}
