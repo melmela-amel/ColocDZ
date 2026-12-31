@@ -1,0 +1,2 @@
+import PageTitle from '../components/PageTitle'
+export default function Statistics(){return <><PageTitle title="Statistiques" description="Vue d'ensemble des dépenses de vos groupes."/><section className="panel placeholder"><h2>Statistiques</h2><p>La répartition par catégorie et les graphiques seront ajoutés après validation des règles de calcul.</p></section></>}
