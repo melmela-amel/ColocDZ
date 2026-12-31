@@ -1,0 +1,1 @@
+export default function PageTitle({title,description,action}){return <div className="page-title"><div><div className="eyebrow">VOTRE ESPACE</div><h1>{title}</h1><p>{description}</p></div>{action}</div>}
